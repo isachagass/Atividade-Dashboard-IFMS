@@ -184,7 +184,7 @@ aside{
     margin-left: 1.5em;
 }
 .container aside .itens .num-aside{
-    width: 4rem;
+    width: 3rem;
     aspect-ratio: 1/1;
     font-size: .8em;
     padding: 0px;
@@ -912,6 +912,13 @@ main .box2 .card2 .cards .card img{
     height: 80%;
     border-radius: 5px;
 }
+main .box2 .card2 .cards .card .container{
+    width: 70%;
+    height: 100%;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
 main .box2 .card2 .cards .card .info{
     display: flex;
     justify-content: space-between;
@@ -927,7 +934,8 @@ main .box2 .card2 .cards .card .info .text-menor{
     justify-content: space-around;
     font-size: .6em;
 }
-main .box2 .card2 .cards .card .text-green{
+main .box2 .card2 .cards .card .text-green, 
+main .box2 .card2 .cards .card .text-red{
     font-size: .8em;
 }
 main .box2 .card2 .button{
